@@ -19,25 +19,39 @@ Ga naar docker.com en klik op "Docker Desktop downloaden". Docker Desktop bevat 
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/eda67281-aea1-4dde-aedf-477f222d91ac" />
 
+
+
 ### **Stap 2**
 Voer het installatieprogramma uit. Gebruik WSL 2 in plaats van Hyper-V. WSL 2 biedt betere prestaties op Windows. Kies "All-users installation" als Docker beschikbaar moet zijn voor iedereen op de computer.
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/66b39f73-5587-469b-9dd1-2d6929b83f89" />
+
+
+
 
 ### **Stap 3**
 Het installatieprogramma installeert bestanden/componenten en maakt de docker-gebruikersgroep aan. Dit duurt doorgaans 1 tot 3 minuten.
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/a2e04197-4b35-4ad6-ba6e-53fe064215ed" />
 
+
+
+
 ### **Stap 4**
 Zodra "Installation succeeded" verschijnt, klik op "Close". Het is mogelijk dat er gevraagd wordt om uw computer opnieuw op te starten. Doe dit indien gevraagd.
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/8a637e09-9b07-4652-92c9-edc110d798bb" />
 
+
+
+
 ### **Stap 5**
 Docker Desktop wordt gestart en vraagt ​​u om in te loggen. U kunt inloggen met Google, GitHub of een Docker-account. Klik op "Skip" als u alleen lokaal wilt experimenteren.
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/80aa659b-0995-4a85-b9c5-63c85750d4ea" />
+
+
+
 
 ### **Stap 6**
 Open PowerShell of Command Prompt en voer deze twee commando's uit om te controleren of Docker werkt:
@@ -93,20 +107,20 @@ Docker Compose wordt gebruikt om meerdere Docker-containers binnen een project t
 
 ## **Basiscommando's**
 
-### Container
+**Container**
 * `docker ps -a` Toon alle containers, ook de gestopte.
 * `docker stop <containernaam>` Stop de container.
 * `docker rm -f <containernaam>` Stop en verwijder de container in één commando.
 * `docker logs -f <containernaam>` Volg de logs van de container live mee. Druk Ctrl+C om te stoppen.
 * `docker exec -it <containernaam> sh` Open een interactieve shell in de container.
 
-### Image
+**Image**
 * `docker run -d -p 80:80 <imagenaam>` Start een nieuwe container van een image.
 * `docker images` Toon alle lokale images.
 * `docker pull <imagenaam>` Download de nieuwste versie van een image van Docker Hub.
 * `docker rmi <imagenaam>` Verwijder een image lokaal. Zorg dat de container eerst verwijderd is.
 
-### Docker Compose
+**Docker Compose**
 * `docker compose up -d` Start alle services uit je docker-compose.yml op de achtergrond.
 * `docker compose down` Stop en verwijder alle Compose containers.
 
